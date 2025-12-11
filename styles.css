@@ -65,3 +65,70 @@ body.dark-mode .btn-light:hover {
   background-color: #009c88;
   border-color: #009c88;
 }
+/* General */
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+  line-height: 1.6;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Navbar */
+.navbar {
+  transition: background-color 0.3s;
+}
+
+/* Header */
+#header {
+  background: url('https://via.placeholder.com/1500x800') no-repeat center center/cover;
+  color: white;
+  padding: 100px 0;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+
+/* Skill Cards */
+.skill-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Dark Mode */
+body.dark-mode {
+  background-color: #222;
+  color: white;
+}
+
+body.dark-mode .navbar {
+  background-color: #333;
+}
+
+body.dark-mode #header {
+  background: url('https://via.placeholder.com/1500x800') no-repeat center center/cover;
+  color: white;
+}
+
+body.dark-mode .skill-card {
+  background-color: #333;
+  color: white;
+  box-shadow: 0 4px 12px rgba(255,255,255,0.2);
+}
+
+body.dark-mode .btn-light {
+  background-color: #00bfae;
+  border-color: #00bfae;
+  color: white;
+}
+
+body.dark-mode .btn-light:hover {
+  background-color: #009c88;
+  border-color: #009c88;
+}
